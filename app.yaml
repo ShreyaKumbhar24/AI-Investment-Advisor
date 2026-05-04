@@ -1,0 +1,9 @@
+command: [
+  "streamlit",
+  "run",
+  "app.py"
+]
+env:
+  # Set in Databricks Apps UI / secrets — do not commit real keys
+  - name: GEMINI_API_KEY
+    value: "AIzaSyDKM20-zxOnyyxBVcziEHs0Li51sCgBCq4"
